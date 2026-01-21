@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sakura Travels – Explore Japan</title>
+  <style>
+    /* GENERAL */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f0f2f5;
+      color: #1f2933;
+      line-height: 1.8;
+    }
+
+    /* MENU */
+    .menu {
+      background: #111827;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .menu button {
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 20px;
+      margin: 0 25px;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .menu button:hover {
+      background: #fbbf24;
+      color: #111827;
+    }
+
+    /* PAGE SECTIONS */
+    .page {
+      display: none;
+      background: #fff;
+      margin: 40px auto;
+      padding: 60px 80px;
+      max-width: 1100px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .active {
+      display: block;
+    }
+
+    h1 {
+      font-size: 46px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 20px;
+      margin-bottom: 18px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 14px;
+      margin: 30px 0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      text-align: center;
+      background: linear-gradient(to right, #fbbf24, #f97316);
+      color: #111827;
+      padding: 100px 20px;
+      border-radius: 16px;
+      margin-bottom: 40px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    .hero p {
+      font-size: 24px;
+      margin-top: 20px;
+    }
+  </style>
+  <script>
+    function showPage(pageId) {
+      const pages = document.getElementsByClassName("page");
+      for (let i = 0; i < pages.length; i++) {
+        pages[i].classList.remove("active");
+      }
+      document.getElementById(pageId).classList.add("active");
+      window.scrollTo(0,0);
+    }
+  </script>
+</head>
+<body>
+
+<!-- MENU -->
+<div class="menu">
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('about')">About Us</button>
+  <button onclick="showPage('whatwedo')">What We Do</button>
+  <button onclick="showPage('services')">Services</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="page active">
+  <div class="hero">
+    <h1>🌸 Sakura Travels 🌸</h1>
+    <p>Explore Japan like never before — immersive, exciting, unforgettable!</p>
+  </div>
+  <p>
+    Sakura Travels is your trusted travel agency for exploring Japan in depth.
+    From bustling Tokyo streets to the serene temples of Kyoto, we ensure every trip
+    is carefully planned, safe, and unforgettable. Our itineraries are designed for
+    students, families, and first-time travelers who want authentic experiences.
+  </p>
+  <p>
+    Learn about Japanese culture, taste authentic cuisine, explore nature, and witness
+    technological marvels — all in one trip. We turn your curiosity into adventure.
+  </p>
+  <img src="https://images.unsplash.com/photo-1549693578-d683be217e58?auto=format&fit=crop&w=1200&q=80" alt="Tokyo skyline">
+</div>
+
+<!-- ABOUT US -->
+<div id="about" class="page">
+  <h2>About Us</h2>
+  <p>
+    Sakura Travels was created to make Japan accessible, fun, and meaningful. We
+    go beyond simple tours — we craft experiences that immerse travelers in culture,
+    history, and the vibrant lifestyle of Japan.
+  </p>
+  <p>
+    Our team researches every destination, from local food and customs to transportation
+    and hidden gems, so you can explore confidently. We believe travel broadens minds,
+    especially for students and first-time international travelers.
+  </p>
+  <p>
+    With Sakura Travels, Japan becomes not just a destination but a journey that
+    inspires learning, adventure, and memories that last a lifetime.
+  </p>
+  <img src="https://images.unsplash.com/photo-1505060897201-7a0e28b0f1e1?auto=format&fit=crop&w=1200&q=80" alt="Kyoto temple">
+
+
+</div>
+
+<!-- WHAT WE DO -->
+<div id="whatwedo" class="page">
+  <h2>What We Do</h2>
+  <p>
+    We provide full-service Japan travel planning from start to finish. Our services
+    include itinerary creation, sightseeing guidance, cultural immersion, and support
+    throughout your journey.
+  </p>
+  <p>
+    Explore iconic destinations like Tokyo, Kyoto, Osaka, and Mount Fuji. Visit temples,
+    gardens, anime districts, bustling markets, and natural wonders. Each trip is balanced
+    to combine education, adventure, and relaxation.
+  </p>
+  <p>
+    We focus on experiences that are safe, affordable, and deeply memorable — so every
+    traveler leaves with stories, knowledge, and joy.
+  </p>
+  <img src="https://images.unsplash.com/photo-1526481280691-3d8bda66c9c8?auto=format&fit=crop&w=1200&q=80" alt="Mount Fuji">
+</div>
+
+<!-- SERVICES -->
+<div id="services" class="page">
+  <h2>Our Services</h2>
+  <p>
+    Sakura Travels provides a range of services designed to make your Japan adventure
+    seamless and enjoyable:
+  </p>
+  <p>
+    ✔ Customized Japan tour packages for students and families<br><br>
+    ✔ Budget-friendly travel planning and guidance<br><br>
+    ✔ Hotel booking and public transport support<br><br>
+    ✔ Cultural, historical, and city sightseeing tours<br><br>
+    ✔ 24/7 customer support before and during the trip
+  </p>
+  <p>
+    Our mission is to give you an affordable, safe, and enriching travel experience
+    so you can explore Japan with confidence and excitement.
+  </p>
+  <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1200&q=80" alt="Tokyo night lights">
+</div>
+
+</body>
+</html>
